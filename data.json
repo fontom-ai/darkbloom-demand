@@ -1,311 +1,311 @@
 {
- "generated_at": "2026-11-30T00:21:22Z",
+ "generated_at": "2026-11-30T03:21:52Z",
  "windows": {
   "24h": {
    "network": {
-    "requests": 6367467,
-    "tokens": 1776024195,
-    "nodes": 1075,
-    "serving": 221,
-    "samples": 24,
-    "first": 1795914592,
-    "last": 1795998082,
-    "coverage": 0.7079135235408366
+    "requests": 6366157,
+    "tokens": 1906407493,
+    "nodes": 1076,
+    "serving": 222,
+    "samples": 22,
+    "first": 1795925482,
+    "last": 1796008912,
+    "coverage": 0.6991751852805389
    },
    "models": [
     {
      "model": "gemma-4-26b-qat-4bit",
-     "requests": 3625141,
-     "tokens": 753700198,
-     "share": 0.8042257814330236,
+     "requests": 3495855,
+     "tokens": 733487093,
+     "share": 0.7853984860681469,
      "nodes": 583,
-     "serving": 97,
-     "per_node": 258.9016569061563,
-     "samples": 24
+     "serving": 99,
+     "per_node": 272.3689131281652,
+     "samples": 22
     },
     {
      "model": "gpt-oss-20b",
-     "requests": 390770,
-     "tokens": 311001204,
-     "share": 0.08669105797831936,
-     "nodes": 428,
-     "serving": 62,
-     "per_node": 37.997860754570205,
-     "samples": 24
+     "requests": 453518,
+     "tokens": 401819572,
+     "share": 0.10188990979450059,
+     "nodes": 429,
+     "serving": 60,
+     "per_node": 48.06252649427723,
+     "samples": 22
     },
     {
      "model": "qwen3.6-35b-a3b-vl-mtp-mxfp8",
-     "requests": 220700,
-     "tokens": 32248652,
-     "share": 0.048961579690905345,
-     "nodes": 493,
+     "requests": 214581,
+     "tokens": 30751085,
+     "share": 0.04820897678507519,
+     "nodes": 492,
      "serving": 8,
-     "per_node": 18.668583995939773,
-     "samples": 24
+     "per_node": 19.804430087678817,
+     "samples": 22
     },
     {
      "model": "EigenLabs/Qwen3.8-27B-4bit-mtp",
-     "requests": 149451,
-     "tokens": 57138431,
-     "share": 0.03315521996549839,
+     "requests": 148146,
+     "tokens": 59799185,
+     "share": 0.03328331527396065,
      "nodes": 159,
      "serving": 27,
-     "per_node": 39.154047681425205,
-     "samples": 24
+     "per_node": 42.32742857142857,
+     "samples": 22
     },
     {
      "model": "qwen3.5-35b-a3b",
-     "requests": 32358,
-     "tokens": 11634219,
-     "share": 0.007178517424731832,
-     "nodes": 253,
+     "requests": 37159,
+     "tokens": 13039457,
+     "share": 0.008348350358869654,
+     "nodes": 254,
      "serving": 3,
-     "per_node": 5.32203947368421,
-     "samples": 24
+     "per_node": 6.660512636673238,
+     "samples": 22
     },
     {
      "model": "nvidia-nemotron-3.5-super",
-     "requests": 25516,
-     "tokens": 5123858,
-     "share": 0.005660641900286093,
+     "requests": 30946,
+     "tokens": 5009532,
+     "share": 0.006952502763948984,
      "nodes": 54,
-     "serving": 5,
-     "per_node": 19.764523625096825,
-     "samples": 24
+     "serving": 4,
+     "per_node": 26.203217612193058,
+     "samples": 22
     },
     {
      "model": "mimo-v2.6-flash-mopd",
-     "requests": 23373,
-     "tokens": 8968886,
-     "share": 0.005185224295947126,
+     "requests": 28398,
+     "tokens": 10408764,
+     "share": 0.006380054724055556,
      "nodes": 23,
      "serving": 7,
-     "per_node": 42.34239130434783,
-     "samples": 24
+     "per_node": 56.345238095238095,
+     "samples": 22
     },
     {
      "model": "thinkingmachines/Inkling-2-Mini",
-     "requests": 16974,
-     "tokens": 19265682,
-     "share": 0.003765626885697451,
+     "requests": 19905,
+     "tokens": 20986846,
+     "share": 0.004471969479622715,
      "nodes": 68,
      "serving": 6,
-     "per_node": 10.362637362637363,
-     "samples": 24
+     "per_node": 13.323293172690763,
+     "samples": 22
     },
     {
      "model": "Qwen3.5-9B",
-     "requests": 11924,
-     "tokens": 4572310,
-     "share": 0.002645300753214116,
-     "nodes": 262,
+     "requests": 11254,
+     "tokens": 4024235,
+     "share": 0.0025283870647412224,
+     "nodes": 261,
      "serving": 2,
-     "per_node": 1.899330997132845,
-     "samples": 24
+     "per_node": 1.9606271777003483,
+     "samples": 22
     },
     {
      "model": "glm-5.3-flash",
-     "requests": 4245,
-     "tokens": 4876762,
-     "share": 0.000941739491562724,
-     "nodes": 12,
+     "requests": 4052,
+     "tokens": 5074860,
+     "share": 0.0009103451560628606,
+     "nodes": 11,
      "serving": 2,
-     "per_node": 15.26978417266187,
-     "samples": 24
+     "per_node": 16.143426294820717,
+     "samples": 22
     },
     {
      "model": "EigenLabs/Ternary-Bonsai-2-9B-MLX-2bit",
-     "requests": 3339,
-     "tokens": 1280811,
-     "share": 0.0007407463279924466,
+     "requests": 3344,
+     "tokens": 1236561,
+     "share": 0.000751281885951186,
      "nodes": 138,
      "serving": 1,
-     "per_node": 1.008761329305136,
-     "samples": 24
-    },
-    {
-     "model": "ternary-bonsai-2-27b",
-     "requests": 1991,
-     "tokens": 971565,
-     "share": 0.0004416968969850138,
-     "nodes": 182,
-     "serving": 2,
-     "per_node": 0.4550857142857143,
-     "samples": 24
+     "per_node": 1.1029023746701847,
+     "samples": 22
     },
     {
      "model": "nvidia-nemotron-3.5-lightning",
-     "requests": 1775,
-     "tokens": 1903142,
-     "share": 0.00039377799706097414,
+     "requests": 2107,
+     "tokens": 2717148,
+     "share": 0.00047337049452725744,
      "nodes": 149,
      "serving": 1,
-     "per_node": 0.49498047964305636,
-     "samples": 24
+     "per_node": 0.64257395547423,
+     "samples": 22
+    },
+    {
+     "model": "ternary-bonsai-2-27b",
+     "requests": 1735,
+     "tokens": 1128075,
+     "share": 0.00038979487802790304,
+     "nodes": 182,
+     "serving": 2,
+     "per_node": 0.43385846461615407,
+     "samples": 22
     },
     {
      "model": "gemma-4-26b-8bit",
      "requests": 59,
      "tokens": 7212,
-     "share": 1.3088958775547872e-05,
+     "share": 1.3255272509306212e-05,
      "nodes": 10,
      "serving": 0,
-     "per_node": 0.2341269841269841,
-     "samples": 24
+     "per_node": 0.2565217391304348,
+     "samples": 22
     }
    ]
   },
   "7d": {
    "network": {
-    "requests": 60464758,
-    "tokens": 13514284888,
+    "requests": 60064564,
+    "tokens": 13577607206,
     "nodes": 1100,
     "serving": 236,
-    "samples": 155,
-    "first": 1795395742,
-    "last": 1795998082,
-    "coverage": 0.5922558228050793
+    "samples": 153,
+    "first": 1795406632,
+    "last": 1796008912,
+    "coverage": 0.590380211533709
    },
    "models": [
     {
      "model": "gemma-4-26b-qat-4bit",
-     "requests": 23166997,
-     "tokens": 4626662625,
-     "share": 0.6469311814195823,
-     "nodes": 596,
-     "serving": 101,
-     "per_node": 250.95049665825363,
-     "samples": 155
+     "requests": 22974963,
+     "tokens": 4576292736,
+     "share": 0.647895105965918,
+     "nodes": 595,
+     "serving": 100,
+     "per_node": 252.20605734609643,
+     "samples": 153
     },
     {
      "model": "qwen3.6-35b-a3b-vl-mtp-mxfp8",
-     "requests": 4960008,
-     "tokens": 592413672,
-     "share": 0.1385066797949937,
+     "requests": 4750276,
+     "tokens": 568811286,
+     "share": 0.13395802084152897,
      "nodes": 512,
      "serving": 18,
-     "per_node": 62.514279952610224,
-     "samples": 155
+     "per_node": 60.68623843834636,
+     "samples": 153
     },
     {
      "model": "gpt-oss-20b",
-     "requests": 4295842,
-     "tokens": 2098867382,
-     "share": 0.11996005094021729,
-     "nodes": 425,
+     "requests": 4328844,
+     "tokens": 2189461481,
+     "share": 0.12207361735859719,
+     "nodes": 424,
      "serving": 57,
-     "per_node": 65.28436825628401,
-     "samples": 155
+     "per_node": 66.69096735429602,
+     "samples": 153
     },
     {
      "model": "EigenLabs/Qwen3.8-27B-4bit-mtp",
-     "requests": 2312434,
-     "tokens": 361178683,
-     "share": 0.06457399979698751,
+     "requests": 2322270,
+     "tokens": 368280201,
+     "share": 0.06548813017594293,
      "nodes": 152,
-     "serving": 26,
-     "per_node": 98.38470047651464,
-     "samples": 155
+     "serving": 27,
+     "per_node": 99.93415956622773,
+     "samples": 153
     },
     {
      "model": "mimo-v2.6-flash-mopd",
-     "requests": 255464,
-     "tokens": 105039048,
-     "share": 0.007133752697001349,
+     "requests": 256376,
+     "tokens": 103106485,
+     "share": 0.0072298160256936295,
      "nodes": 26,
      "serving": 10,
-     "per_node": 63.437794884529424,
-     "samples": 155
+     "per_node": 64.80687563195146,
+     "samples": 153
     },
     {
      "model": "qwen3.5-35b-a3b",
-     "requests": 234441,
-     "tokens": 92561060,
-     "share": 0.006546691964573064,
+     "requests": 235030,
+     "tokens": 92203419,
+     "share": 0.006627857757819662,
      "nodes": 250,
      "serving": 5,
-     "per_node": 6.050558752935712,
-     "samples": 155
+     "per_node": 6.137194485063715,
+     "samples": 153
     },
     {
      "model": "nvidia-nemotron-3.5-super",
-     "requests": 212236,
-     "tokens": 45439614,
-     "share": 0.005926624249995218,
+     "requests": 218080,
+     "tokens": 45269057,
+     "share": 0.006149866909863898,
      "nodes": 54,
      "serving": 5,
-     "per_node": 25.131557134399053,
-     "samples": 155
+     "per_node": 26.15809044020631,
+     "samples": 153
     },
     {
      "model": "Qwen3.5-9B",
-     "requests": 121436,
-     "tokens": 80020792,
-     "share": 0.0033910625078799983,
+     "requests": 121242,
+     "tokens": 79627581,
+     "share": 0.0034190304653600456,
      "nodes": 278,
      "serving": 4,
-     "per_node": 2.8153197013956506,
-     "samples": 155
+     "per_node": 2.8528200663545022,
+     "samples": 153
     },
     {
      "model": "thinkingmachines/Inkling-2-Mini",
-     "requests": 91918,
-     "tokens": 84473504,
-     "share": 0.0025667815441822333,
+     "requests": 95753,
+     "tokens": 87236409,
+     "share": 0.002700239390224678,
      "nodes": 63,
      "serving": 5,
-     "per_node": 13.86813518406759,
-     "samples": 105
+     "per_node": 14.297894579662536,
+     "samples": 106
     },
     {
      "model": "glm-5.3-flash",
-     "requests": 75443,
-     "tokens": 40081132,
-     "share": 0.002106722296370028,
+     "requests": 74445,
+     "tokens": 39524360,
+     "share": 0.002099352724251733,
      "nodes": 11,
      "serving": 2,
-     "per_node": 46.00182926829269,
-     "samples": 155
+     "per_node": 45.89704069050555,
+     "samples": 153
     },
     {
      "model": "nvidia-nemotron-3.5-lightning",
-     "requests": 31383,
-     "tokens": 16038358,
-     "share": 0.0008763605082907703,
+     "requests": 31526,
+     "tokens": 16824212,
+     "share": 0.0008890347771476946,
      "nodes": 154,
      "serving": 2,
-     "per_node": 1.3106832609421986,
-     "samples": 155
+     "per_node": 1.3356210811726825,
+     "samples": 153
     },
     {
      "model": "ternary-bonsai-2-27b",
-     "requests": 26857,
-     "tokens": 7422811,
-     "share": 0.0007499733668280668,
-     "nodes": 203,
+     "requests": 26692,
+     "tokens": 7626981,
+     "share": 0.0007527157353177144,
+     "nodes": 202,
      "serving": 2,
-     "per_node": 0.854284623703798,
-     "samples": 155
+     "per_node": 0.8623675368312226,
+     "samples": 153
     },
     {
      "model": "EigenLabs/Ternary-Bonsai-2-9B-MLX-2bit",
-     "requests": 26083,
-     "tokens": 6739104,
-     "share": 0.0007283596577047497,
+     "requests": 25370,
+     "tokens": 6684735,
+     "share": 0.0007154352691821675,
      "nodes": 144,
      "serving": 1,
-     "per_node": 1.1714799011902088,
-     "samples": 155
+     "per_node": 1.1554401785307646,
+     "samples": 153
     },
     {
      "model": "gemma-4-26b-8bit",
      "requests": 63,
      "tokens": 7410,
-     "share": 1.7592553937583574e-06,
+     "share": 1.7766031516939912e-06,
      "nodes": 11,
      "serving": 0,
-     "per_node": 0.03695014662756598,
-     "samples": 155
+     "per_node": 0.0375,
+     "samples": 153
     }
    ]
   }

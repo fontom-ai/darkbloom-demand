@@ -4221,3 +4221,18 @@ hour_utc,model,nodes_offering,nodes_serving,requests,completion_tokens
 2026-12-04T09:00Z,qwen3.6-35b-a3b-vl-mtp-mxfp8,489,7,7158,1363932
 2026-12-04T09:00Z,ternary-bonsai-2-27b,186,0,17,1405
 2026-12-04T09:00Z,thinkingmachines/Inkling-2-Mini,84,10,1990,1273906
+2026-12-04T10:00Z,EigenLabs/Qwen3.8-27B-4bit-mtp,158,52,28369,3815415
+2026-12-04T10:00Z,EigenLabs/Ternary-Bonsai-2-9B-MLX-2bit,151,3,61,18379
+2026-12-04T10:00Z,Qwen3.5-9B,266,0,1754,339363
+2026-12-04T10:00Z,ALL (network total),1084,200,319689,79144952
+2026-12-04T10:00Z,gemma-4-26b-8bit,12,0,0,0
+2026-12-04T10:00Z,gemma-4-26b-qat-4bit,580,58,94648,12677232
+2026-12-04T10:00Z,glm-5.3-flash,9,3,1013,543400
+2026-12-04T10:00Z,gpt-oss-20b,446,51,69525,29416998
+2026-12-04T10:00Z,mimo-v2.6-flash-mopd,15,12,3551,1438311
+2026-12-04T10:00Z,nvidia-nemotron-3.5-lightning,159,2,446,259309
+2026-12-04T10:00Z,nvidia-nemotron-3.5-super,48,2,1362,206104
+2026-12-04T10:00Z,qwen3.5-35b-a3b,245,1,206,92500
+2026-12-04T10:00Z,qwen3.6-35b-a3b-vl-mtp-mxfp8,500,7,9780,3100153
+2026-12-04T10:00Z,ternary-bonsai-2-27b,185,0,65,40676
+2026-12-04T10:00Z,thinkingmachines/Inkling-2-Mini,85,9,2782,1074462

@@ -1,18 +1,4 @@
 hour_utc,model,nodes_offering,nodes_serving,requests,completion_tokens
-2026-11-25T01:00Z,EigenLabs/Qwen3.8-27B-4bit-mtp,147,10,0,0
-2026-11-25T01:00Z,EigenLabs/Ternary-Bonsai-2-9B-MLX-2bit,147,1,0,0
-2026-11-25T01:00Z,Qwen3.5-9B,286,5,0,0
-2026-11-25T01:00Z,ALL (network total),1113,129,249542,40969921
-2026-11-25T01:00Z,gemma-4-26b-8bit,10,0,0,0
-2026-11-25T01:00Z,gemma-4-26b-qat-4bit,587,36,0,0
-2026-11-25T01:00Z,glm-5.3-flash,10,4,0,0
-2026-11-25T01:00Z,gpt-oss-20b,419,28,0,0
-2026-11-25T01:00Z,mimo-v2.6-flash-mopd,27,16,0,0
-2026-11-25T01:00Z,nvidia-nemotron-3.5-lightning,158,2,0,0
-2026-11-25T01:00Z,nvidia-nemotron-3.5-super,52,14,0,0
-2026-11-25T01:00Z,qwen3.5-35b-a3b,262,3,0,0
-2026-11-25T01:00Z,qwen3.6-35b-a3b-vl-mtp-mxfp8,526,10,0,0
-2026-11-25T01:00Z,ternary-bonsai-2-27b,218,0,0,0
 2026-11-25T02:00Z,EigenLabs/Qwen3.8-27B-4bit-mtp,149,27,3066,873025
 2026-11-25T02:00Z,EigenLabs/Ternary-Bonsai-2-9B-MLX-2bit,145,2,54,4805
 2026-11-25T02:00Z,Qwen3.5-9B,285,3,249,267490
@@ -4392,3 +4378,19 @@ hour_utc,model,nodes_offering,nodes_serving,requests,completion_tokens
 2026-12-09T01:00Z,qwen4-35b-a3b,3,0,0,0
 2026-12-09T01:00Z,ternary-bonsai-2-27b,153,2,48,53086
 2026-12-09T01:00Z,thinkingmachines/Inkling-2-Mini,112,3,926,313718
+2026-12-09T02:00Z,EigenLabs/Qwen3.8-27B-4bit-mtp,121,5,0,0
+2026-12-09T02:00Z,EigenLabs/Ternary-Bonsai-2-9B-MLX-2bit,122,0,0,0
+2026-12-09T02:00Z,Qwen3.5-9B,209,1,0,0
+2026-12-09T02:00Z,ALL (network total),854,152,201065,44645998
+2026-12-09T02:00Z,gemma-4-26b-8bit,9,0,0,0
+2026-12-09T02:00Z,gemma-4-26b-qat-4bit,472,90,0,0
+2026-12-09T02:00Z,glm-5.3-flash,12,8,0,0
+2026-12-09T02:00Z,gpt-oss-20b,324,15,0,0
+2026-12-09T02:00Z,mimo-v2.6-flash-mopd,16,13,0,0
+2026-12-09T02:00Z,nvidia-nemotron-3.5-lightning,166,1,0,0
+2026-12-09T02:00Z,nvidia-nemotron-3.5-super,40,0,0,0
+2026-12-09T02:00Z,qwen3.5-35b-a3b,199,1,0,0
+2026-12-09T02:00Z,qwen3.6-35b-a3b-vl-mtp-mxfp8,381,14,0,0
+2026-12-09T02:00Z,qwen4-35b-a3b,18,1,0,0
+2026-12-09T02:00Z,ternary-bonsai-2-27b,150,1,0,0
+2026-12-09T02:00Z,thinkingmachines/Inkling-2-Mini,111,2,0,0

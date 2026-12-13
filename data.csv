@@ -1,19 +1,4 @@
 hour_utc,model,nodes_offering,nodes_serving,requests,completion_tokens
-2026-11-29T21:00Z,EigenLabs/Qwen3.8-27B-4bit-mtp,159,42,0,0
-2026-11-29T21:00Z,EigenLabs/Ternary-Bonsai-2-9B-MLX-2bit,136,3,0,0
-2026-11-29T21:00Z,Qwen3.5-9B,261,1,0,0
-2026-11-29T21:00Z,ALL (network total),1086,174,230264,56866931
-2026-11-29T21:00Z,gemma-4-26b-8bit,11,0,0,0
-2026-11-29T21:00Z,gemma-4-26b-qat-4bit,590,70,0,0
-2026-11-29T21:00Z,glm-5.3-flash,12,1,0,0
-2026-11-29T21:00Z,gpt-oss-20b,429,24,0,0
-2026-11-29T21:00Z,mimo-v2.6-flash-mopd,25,5,0,0
-2026-11-29T21:00Z,nvidia-nemotron-3.5-lightning,147,0,0,0
-2026-11-29T21:00Z,nvidia-nemotron-3.5-super,55,0,0,0
-2026-11-29T21:00Z,qwen3.5-35b-a3b,252,1,0,0
-2026-11-29T21:00Z,qwen3.6-35b-a3b-vl-mtp-mxfp8,492,13,0,0
-2026-11-29T21:00Z,ternary-bonsai-2-27b,178,7,0,0
-2026-11-29T21:00Z,thinkingmachines/Inkling-2-Mini,62,7,0,0
 2026-11-29T22:00Z,EigenLabs/Qwen3.8-27B-4bit-mtp,161,27,12656,4829330
 2026-11-29T22:00Z,EigenLabs/Ternary-Bonsai-2-9B-MLX-2bit,136,0,670,215366
 2026-11-29T22:00Z,Qwen3.5-9B,255,2,143,117579
@@ -4689,3 +4674,19 @@ hour_utc,model,nodes_offering,nodes_serving,requests,completion_tokens
 2026-12-13T21:00Z,qwen4-35b-a3b,103,71,63503,22684318
 2026-12-13T21:00Z,ternary-bonsai-2-27b,162,0,104,33186
 2026-12-13T21:00Z,thinkingmachines/Inkling-2-Mini,101,1,25,7383
+2026-12-13T22:00Z,EigenLabs/Qwen3.8-27B-4bit-mtp,142,26,3139,2326826
+2026-12-13T22:00Z,EigenLabs/Ternary-Bonsai-2-9B-MLX-2bit,131,1,273,16988
+2026-12-13T22:00Z,Qwen3.5-9B,220,1,782,603963
+2026-12-13T22:00Z,ALL (network total),993,199,267678,61922377
+2026-12-13T22:00Z,gemma-4-26b-8bit,7,0,0,0
+2026-12-13T22:00Z,gemma-4-26b-qat-4bit,509,64,79041,10780305
+2026-12-13T22:00Z,glm-5.3-flash,8,0,439,96719
+2026-12-13T22:00Z,gpt-oss-20b,364,24,29208,10070097
+2026-12-13T22:00Z,mimo-v2.6-flash-mopd,12,0,0,0
+2026-12-13T22:00Z,nvidia-nemotron-3.5-lightning,161,0,12,3242
+2026-12-13T22:00Z,nvidia-nemotron-3.5-super,48,36,27062,1772997
+2026-12-13T22:00Z,qwen3.5-35b-a3b,209,1,1117,313248
+2026-12-13T22:00Z,qwen3.6-35b-a3b-vl-mtp-mxfp8,412,24,21804,2864279
+2026-12-13T22:00Z,qwen4-35b-a3b,102,18,30040,10835605
+2026-12-13T22:00Z,ternary-bonsai-2-27b,159,0,75,2624
+2026-12-13T22:00Z,thinkingmachines/Inkling-2-Mini,99,4,18,7309
